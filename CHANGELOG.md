@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.5.0 – unreleased
+## 0.5.0 – 2026-11-28
 - **Home page**: current edition and latest winners (Awards Core Engine blocks) before the list of awards.
 - **Edition page** follows the life of the edition: while it runs, phases and categories; when it is closed, winners first, then all the categories and the phases.
 - **Category page of an edition**: finalists and winner.

@@ -3,7 +3,7 @@ Contributors: rufusinfabula
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 0.4.0
+Stable tag: 0.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,9 @@ Fonts (assets/fonts), all licensed under the SIL Open Font License 1.1, https://
 Icons of the light/dark switch: original drawings, GPL-2.0-or-later.
 
 == Changelog ==
+
+= 0.5.0 =
+* Home, edition and category pages use the Awards Core Engine blocks.
 
 = 0.4.0 =
 * Nine style variations with light and dark versions, bundled fonts, header, footer, templates and patterns.
