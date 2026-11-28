@@ -21,18 +21,31 @@
 <!-- /wp:cover -->
 <!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
-<!-- wp:awards-core/vote-button /-->
 <!-- wp:post-content {"layout":{"type":"constrained"}} /-->
-<!-- wp:group {"className":"acs-coming","layout":{"type":"constrained"}} -->
-<div class="wp-block-group acs-coming"><!-- wp:paragraph -->
-<p><?php echo esc_html( sprintf( /* translators: %s: name of a block */ __( 'Coming in a later version: %s', 'awards-core-studio' ), __( 'Phases and dates', 'awards-core-studio' ) ) ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"acs-coming","layout":{"type":"constrained"}} -->
-<div class="wp-block-group acs-coming"><!-- wp:paragraph -->
-<p><?php echo esc_html( sprintf( /* translators: %s: name of a block */ __( 'Coming in a later version: %s', 'awards-core-studio' ), __( 'Categories, finalists and winners', 'awards-core-studio' ) ) ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
+
+<!-- wp:awards-core/edition-state {"states":["announced","running"],"align":"wide"} -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading"><?php echo esc_html__( 'Phases and dates', 'awards-core-studio' ); ?></h2>
+<!-- /wp:heading -->
+<!-- wp:awards-core/phases {"align":"wide"} /-->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading"><?php echo esc_html__( 'Categories', 'awards-core-studio' ); ?></h2>
+<!-- /wp:heading -->
+<!-- wp:awards-core/categories {"align":"wide"} /-->
+<!-- /wp:awards-core/edition-state -->
+
+<!-- wp:awards-core/edition-state {"states":["closed"],"align":"wide"} -->
+<!-- wp:awards-core/winners {"showHeading":false,"align":"wide"} /-->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading"><?php echo esc_html__( 'All the categories', 'awards-core-studio' ); ?></h2>
+<!-- /wp:heading -->
+<!-- wp:awards-core/categories {"align":"wide"} /-->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading"><?php echo esc_html__( 'Phases', 'awards-core-studio' ); ?></h2>
+<!-- /wp:heading -->
+<!-- wp:awards-core/phases {"align":"wide"} /-->
+<!-- /wp:awards-core/edition-state -->
+
 <!-- wp:group {"className":"acs-coming","layout":{"type":"constrained"}} -->
 <div class="wp-block-group acs-coming"><!-- wp:paragraph -->
 <p><?php echo esc_html( sprintf( /* translators: %s: name of a block */ __( 'Coming in a later version: %s', 'awards-core-studio' ), __( 'Award ceremony', 'awards-core-studio' ) ) ); ?></p>

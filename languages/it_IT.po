@@ -310,14 +310,9 @@ msgstr "Premio"
 #: patterns/template-award.php:27
 #: patterns/template-award.php:32
 #: patterns/template-category.php:23
-#: patterns/template-edition-category.php:18
-#: patterns/template-edition.php:28
-#: patterns/template-edition.php:33
-#: patterns/template-edition.php:38
-#: patterns/template-edition.php:43
+#: patterns/template-edition.php:51
+#: patterns/template-edition.php:56
 #: patterns/template-entity.php:21
-#: patterns/template-home.php:26
-#: patterns/template-home.php:31
 #, php-format
 msgid "Coming in a later version: %s"
 msgstr "In arrivo in una versione successiva: %s"
@@ -351,11 +346,6 @@ msgctxt "Pattern title"
 msgid "Category of an edition"
 msgstr "Categoria di un'edizione"
 
-#. translators: %s: name of a block
-#: patterns/template-edition-category.php:18
-msgid "Category: finalists and winner"
-msgstr "Categoria: finalisti e vincitore"
-
 #: patterns/template-edition.php
 msgctxt "Pattern title"
 msgid "Edition page"
@@ -365,23 +355,17 @@ msgstr "Pagina dell'edizione"
 msgid "Edition"
 msgstr "Edizione"
 
-#. translators: %s: name of a block
 #: patterns/template-edition.php:28
 msgid "Phases and dates"
 msgstr "Fasi e date"
 
 #. translators: %s: name of a block
-#: patterns/template-edition.php:33
-msgid "Categories, finalists and winners"
-msgstr "Categorie, finalisti e vincitori"
-
-#. translators: %s: name of a block
-#: patterns/template-edition.php:38
+#: patterns/template-edition.php:51
 msgid "Award ceremony"
 msgstr "Premiazione"
 
 #. translators: %s: name of a block
-#: patterns/template-edition.php:43
+#: patterns/template-edition.php:56
 msgid "Partners"
 msgstr "Partner"
 
@@ -400,17 +384,7 @@ msgctxt "Pattern title"
 msgid "Home page"
 msgstr "Pagina iniziale"
 
-#. translators: %s: name of a block
-#: patterns/template-home.php:26
-msgid "Current edition: phase, dates and categories"
-msgstr "Edizione in corso: fase, date e categorie"
-
-#. translators: %s: name of a block
-#: patterns/template-home.php:31
-msgid "Latest winners"
-msgstr "Ultimi vincitori"
-
-#: patterns/template-home.php:35
+#: patterns/template-home.php:37
 msgid "Our awards"
 msgstr "I nostri premi"
 
@@ -668,3 +642,15 @@ msgstr "Scuro"
 #: functions.php:85
 msgid "Colours, fonts and the style variation are chosen in Appearance → Editor → Styles."
 msgstr "Colori, font e variante di stile si scelgono in Aspetto → Editor → Stili."
+
+#: patterns/template-edition.php:32
+msgid "Categories"
+msgstr "Categorie"
+
+#: patterns/template-edition.php:40
+msgid "All the categories"
+msgstr "Tutte le categorie"
+
+#: patterns/template-edition.php:44
+msgid "Phases"
+msgstr "Fasi"
