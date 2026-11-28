@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.0 – unreleased
+Theme structure and the nine style variations.
+
+- **Nine style variations** named after cities — Hollywood (default), London, Vienna, Rome, Berlin, Venice, Cannes, Stockholm, Milano — each with its palette, fonts and details (corner radius, buttons, headings, shadows). Shared colour slugs: background, surface, foreground, muted, primary, secondary, accent, winner, honor. Generated from one description by `tools/build-styles.py`.
+- **Light and dark**: every variation has a dark palette (`settings.custom.dark`) swapped in by the theme. **Appearance → Light / dark** sets the mode the site opens in; visitors switch with the sun/moon button in the header, and their choice is kept while they browse (no cookies).
+- **Bundled fonts** (SIL Open Font License, latin and latin-ext, woff2): Playfair Display, Inter, Anton, Space Grotesk, DM Serif Display, DM Sans, Cinzel, Source Sans 3, Archivo, IBM Plex Sans, Bodoni Moda, Karla, Abril Fatface, Lato, EB Garamond, Public Sans, Montserrat. No requests to third-party font services.
+- **Header** (logo, site title, navigation, the Vote button of Awards Core Engine, light/dark switch) and **footer** (site title and tagline, organizer, privacy policy, cookie preferences), as translatable patterns.
+- **Templates**: home page, award, edition (hero with the edition image), category inside an edition, category history, partner, profile, page, page without title, posts, search, 404. Places for the blocks coming in later versions are marked for editors only.
+- **Patterns**: call to vote, newsletter, a project by. Block styles: Card (group), Label (paragraph).
+- Italian translation; translation files renamed to `languages/<locale>.mo`, as themes require (the 0.2.0 files were not loaded).
+
 ## 0.3.0 – 2026-11-28
 - Version aligned with Awards Core Engine 0.3.0 (milestone: MNPA data imported). No theme changes.
 

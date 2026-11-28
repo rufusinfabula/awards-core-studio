@@ -1,0 +1,662 @@
+[
+ {
+  "family": "Abril Fatface",
+  "slug": "abril-fatface",
+  "style": "normal",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "abril-fatface-normal-400-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Abril Fatface",
+  "slug": "abril-fatface",
+  "style": "normal",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin",
+  "file": "abril-fatface-normal-400-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Anton",
+  "slug": "anton",
+  "style": "normal",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "anton-normal-400-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Anton",
+  "slug": "anton",
+  "style": "normal",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin",
+  "file": "anton-normal-400-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Archivo",
+  "slug": "archivo",
+  "style": "italic",
+  "weight": "100 900",
+  "stretch": "62% 125%",
+  "subset": "latin-ext",
+  "file": "archivo-italic-100-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Archivo",
+  "slug": "archivo",
+  "style": "italic",
+  "weight": "100 900",
+  "stretch": "62% 125%",
+  "subset": "latin",
+  "file": "archivo-italic-100-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Archivo",
+  "slug": "archivo",
+  "style": "normal",
+  "weight": "100 900",
+  "stretch": "62% 125%",
+  "subset": "latin-ext",
+  "file": "archivo-normal-100-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Archivo",
+  "slug": "archivo",
+  "style": "normal",
+  "weight": "100 900",
+  "stretch": "62% 125%",
+  "subset": "latin",
+  "file": "archivo-normal-100-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Bodoni Moda",
+  "slug": "bodoni-moda",
+  "style": "italic",
+  "weight": "400 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "bodoni-moda-italic-400-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Bodoni Moda",
+  "slug": "bodoni-moda",
+  "style": "italic",
+  "weight": "400 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "bodoni-moda-italic-400-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Bodoni Moda",
+  "slug": "bodoni-moda",
+  "style": "normal",
+  "weight": "400 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "bodoni-moda-normal-400-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Bodoni Moda",
+  "slug": "bodoni-moda",
+  "style": "normal",
+  "weight": "400 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "bodoni-moda-normal-400-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Cinzel",
+  "slug": "cinzel",
+  "style": "normal",
+  "weight": "400 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "cinzel-normal-400-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Cinzel",
+  "slug": "cinzel",
+  "style": "normal",
+  "weight": "400 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "cinzel-normal-400-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "DM Sans",
+  "slug": "dm-sans",
+  "style": "italic",
+  "weight": "100 1000",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "dm-sans-italic-100-1000-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "DM Sans",
+  "slug": "dm-sans",
+  "style": "italic",
+  "weight": "100 1000",
+  "stretch": "",
+  "subset": "latin",
+  "file": "dm-sans-italic-100-1000-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "DM Sans",
+  "slug": "dm-sans",
+  "style": "normal",
+  "weight": "100 1000",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "dm-sans-normal-100-1000-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "DM Sans",
+  "slug": "dm-sans",
+  "style": "normal",
+  "weight": "100 1000",
+  "stretch": "",
+  "subset": "latin",
+  "file": "dm-sans-normal-100-1000-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "DM Serif Display",
+  "slug": "dm-serif-display",
+  "style": "italic",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "dm-serif-display-italic-400-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "DM Serif Display",
+  "slug": "dm-serif-display",
+  "style": "italic",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin",
+  "file": "dm-serif-display-italic-400-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "DM Serif Display",
+  "slug": "dm-serif-display",
+  "style": "normal",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "dm-serif-display-normal-400-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "DM Serif Display",
+  "slug": "dm-serif-display",
+  "style": "normal",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin",
+  "file": "dm-serif-display-normal-400-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "EB Garamond",
+  "slug": "eb-garamond",
+  "style": "italic",
+  "weight": "400 800",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "eb-garamond-italic-400-800-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "EB Garamond",
+  "slug": "eb-garamond",
+  "style": "italic",
+  "weight": "400 800",
+  "stretch": "",
+  "subset": "latin",
+  "file": "eb-garamond-italic-400-800-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "EB Garamond",
+  "slug": "eb-garamond",
+  "style": "normal",
+  "weight": "400 800",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "eb-garamond-normal-400-800-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "EB Garamond",
+  "slug": "eb-garamond",
+  "style": "normal",
+  "weight": "400 800",
+  "stretch": "",
+  "subset": "latin",
+  "file": "eb-garamond-normal-400-800-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "IBM Plex Sans",
+  "slug": "ibm-plex-sans",
+  "style": "italic",
+  "weight": "100 700",
+  "stretch": "100%",
+  "subset": "latin-ext",
+  "file": "ibm-plex-sans-italic-100-700-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "IBM Plex Sans",
+  "slug": "ibm-plex-sans",
+  "style": "italic",
+  "weight": "100 700",
+  "stretch": "100%",
+  "subset": "latin",
+  "file": "ibm-plex-sans-italic-100-700-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "IBM Plex Sans",
+  "slug": "ibm-plex-sans",
+  "style": "normal",
+  "weight": "100 700",
+  "stretch": "100%",
+  "subset": "latin-ext",
+  "file": "ibm-plex-sans-normal-100-700-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "IBM Plex Sans",
+  "slug": "ibm-plex-sans",
+  "style": "normal",
+  "weight": "100 700",
+  "stretch": "100%",
+  "subset": "latin",
+  "file": "ibm-plex-sans-normal-100-700-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Inter",
+  "slug": "inter",
+  "style": "italic",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "inter-italic-100-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Inter",
+  "slug": "inter",
+  "style": "italic",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "inter-italic-100-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Inter",
+  "slug": "inter",
+  "style": "normal",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "inter-normal-100-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Inter",
+  "slug": "inter",
+  "style": "normal",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "inter-normal-100-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Karla",
+  "slug": "karla",
+  "style": "italic",
+  "weight": "200 800",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "karla-italic-200-800-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Karla",
+  "slug": "karla",
+  "style": "italic",
+  "weight": "200 800",
+  "stretch": "",
+  "subset": "latin",
+  "file": "karla-italic-200-800-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Karla",
+  "slug": "karla",
+  "style": "normal",
+  "weight": "200 800",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "karla-normal-200-800-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Karla",
+  "slug": "karla",
+  "style": "normal",
+  "weight": "200 800",
+  "stretch": "",
+  "subset": "latin",
+  "file": "karla-normal-200-800-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Lato",
+  "slug": "lato",
+  "style": "italic",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "lato-italic-400-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Lato",
+  "slug": "lato",
+  "style": "italic",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin",
+  "file": "lato-italic-400-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Lato",
+  "slug": "lato",
+  "style": "italic",
+  "weight": "700",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "lato-italic-700-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Lato",
+  "slug": "lato",
+  "style": "italic",
+  "weight": "700",
+  "stretch": "",
+  "subset": "latin",
+  "file": "lato-italic-700-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Lato",
+  "slug": "lato",
+  "style": "normal",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "lato-normal-400-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Lato",
+  "slug": "lato",
+  "style": "normal",
+  "weight": "400",
+  "stretch": "",
+  "subset": "latin",
+  "file": "lato-normal-400-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Lato",
+  "slug": "lato",
+  "style": "normal",
+  "weight": "700",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "lato-normal-700-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Lato",
+  "slug": "lato",
+  "style": "normal",
+  "weight": "700",
+  "stretch": "",
+  "subset": "latin",
+  "file": "lato-normal-700-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Lato",
+  "slug": "lato",
+  "style": "normal",
+  "weight": "900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "lato-normal-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Lato",
+  "slug": "lato",
+  "style": "normal",
+  "weight": "900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "lato-normal-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Montserrat",
+  "slug": "montserrat",
+  "style": "italic",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "montserrat-italic-100-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Montserrat",
+  "slug": "montserrat",
+  "style": "italic",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "montserrat-italic-100-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Montserrat",
+  "slug": "montserrat",
+  "style": "normal",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "montserrat-normal-100-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Montserrat",
+  "slug": "montserrat",
+  "style": "normal",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "montserrat-normal-100-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Playfair Display",
+  "slug": "playfair-display",
+  "style": "italic",
+  "weight": "400 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "playfair-display-italic-400-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Playfair Display",
+  "slug": "playfair-display",
+  "style": "italic",
+  "weight": "400 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "playfair-display-italic-400-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Playfair Display",
+  "slug": "playfair-display",
+  "style": "normal",
+  "weight": "400 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "playfair-display-normal-400-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Playfair Display",
+  "slug": "playfair-display",
+  "style": "normal",
+  "weight": "400 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "playfair-display-normal-400-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Public Sans",
+  "slug": "public-sans",
+  "style": "italic",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "public-sans-italic-100-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Public Sans",
+  "slug": "public-sans",
+  "style": "italic",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "public-sans-italic-100-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Public Sans",
+  "slug": "public-sans",
+  "style": "normal",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "public-sans-normal-100-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Public Sans",
+  "slug": "public-sans",
+  "style": "normal",
+  "weight": "100 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "public-sans-normal-100-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Source Sans 3",
+  "slug": "source-sans-3",
+  "style": "italic",
+  "weight": "200 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "source-sans-3-italic-200-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Source Sans 3",
+  "slug": "source-sans-3",
+  "style": "italic",
+  "weight": "200 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "source-sans-3-italic-200-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Source Sans 3",
+  "slug": "source-sans-3",
+  "style": "normal",
+  "weight": "200 900",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "source-sans-3-normal-200-900-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Source Sans 3",
+  "slug": "source-sans-3",
+  "style": "normal",
+  "weight": "200 900",
+  "stretch": "",
+  "subset": "latin",
+  "file": "source-sans-3-normal-200-900-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ },
+ {
+  "family": "Space Grotesk",
+  "slug": "space-grotesk",
+  "style": "normal",
+  "weight": "300 700",
+  "stretch": "",
+  "subset": "latin-ext",
+  "file": "space-grotesk-normal-300-700-latin-ext.woff2",
+  "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+ },
+ {
+  "family": "Space Grotesk",
+  "slug": "space-grotesk",
+  "style": "normal",
+  "weight": "300 700",
+  "stretch": "",
+  "subset": "latin",
+  "file": "space-grotesk-normal-300-700-latin.woff2",
+  "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+ }
+]

@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Awards Core Studio 0.1.0\n"
+"Project-Id-Version: Awards Core Studio 0.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/awards-core-studio\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T13:38:57+00:00\n"
+"POT-Creation-Date: 2026-11-28T16:33:59+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: awards-core-studio\n"
@@ -39,53 +39,494 @@ msgstr ""
 msgid "https://github.com/rufusinfabula"
 msgstr ""
 
-#: functions.php:51
+#: functions.php:54
+#: functions.php:55
+#: functions.php:74
+msgid "Light / dark"
+msgstr ""
+
+#: functions.php:69
+msgid "Saved."
+msgstr ""
+
+#: functions.php:75
+msgid "Every style variation has a light and a dark version. Choose the one the site opens in: visitors can always switch with the sun/moon button in the header, and their choice is kept while they browse."
+msgstr ""
+
+#: functions.php:79
+msgid "The site opens in"
+msgstr ""
+
+#: functions.php:80
+msgid "Light"
+msgstr ""
+
+#: functions.php:81
+msgid "Dark"
+msgstr ""
+
+#: functions.php:85
+msgid "Colours, fonts and the style variation are chosen in Appearance → Editor → Styles."
+msgstr ""
+
+#: functions.php:117
+msgid "Awards"
+msgstr ""
+
+#: functions.php:122
+msgid "Card"
+msgstr ""
+
+#: functions.php:129
+msgid "Label"
+msgstr ""
+
+#: functions.php:154
 msgid "Awards Core Studio is made for the Awards Core Engine plugin, which adds awards, editions, categories and their blocks. Install and activate it to use the theme fully."
 msgstr ""
 
+#: patterns/cta-vote.php
+msgctxt "Pattern title"
+msgid "Call to vote"
+msgstr ""
+
+#: patterns/cta-vote.php
+msgctxt "Pattern description"
+msgid "A band inviting visitors to vote, with the button of the phase open now."
+msgstr ""
+
+#: patterns/cta-vote.php:15
+msgid "Your vote counts"
+msgstr ""
+
+#: patterns/cta-vote.php:18
+msgid "Choose the people and organisations that make a difference, and invite your friends to do the same."
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php:26
+msgid "Organized by"
+msgstr ""
+
+#: patterns/footer.php:47
+msgid "Privacy Policy"
+msgstr ""
+
+#: patterns/footer.php:51
+msgid "Cookie preferences"
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/header.php:31
+msgid "Dark mode"
+msgstr ""
+
+#: patterns/header.php:31
+msgid "Light or dark"
+msgstr ""
+
+#: patterns/newsletter.php
+msgctxt "Pattern title"
+msgid "Newsletter"
+msgstr ""
+
+#: patterns/newsletter.php
+msgctxt "Pattern description"
+msgid "An invitation to subscribe to the newsletter."
+msgstr ""
+
+#: patterns/newsletter.php:15
+msgid "Newsletter"
+msgstr ""
+
+#: patterns/newsletter.php:18
+msgid "Stay in touch"
+msgstr ""
+
+#: patterns/newsletter.php:21
+msgid "News about the awards, the finalists and the ceremony, straight to your inbox."
+msgstr ""
+
+#: patterns/newsletter.php:25
+msgid "Subscribe"
+msgstr ""
+
+#: patterns/project-by.php
+msgctxt "Pattern title"
+msgid "A project by"
+msgstr ""
+
+#: patterns/project-by.php
+msgctxt "Pattern description"
+msgid "Who organises the awards, with their details."
+msgstr ""
+
+#: patterns/project-by.php:15
+msgid "A project by"
+msgstr ""
+
+#: patterns/template-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr ""
+
+#: patterns/template-404.php:16
+msgid "Page not found"
+msgstr ""
+
+#: patterns/template-404.php:19
+msgid "The page you are looking for does not exist or has moved. Try a search."
+msgstr ""
+
+#: patterns/template-404.php:21
+#: patterns/template-search.php:16
+msgid "Search"
+msgstr ""
+
+#: patterns/template-award.php
+msgctxt "Pattern title"
+msgid "Award page"
+msgstr ""
+
+#: patterns/template-award.php:16
+msgid "Award"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-award.php:27
+#: patterns/template-award.php:32
+#: patterns/template-category.php:23
+#: patterns/template-edition-category.php:18
+#: patterns/template-edition.php:28
+#: patterns/template-edition.php:33
+#: patterns/template-edition.php:38
+#: patterns/template-edition.php:43
+#: patterns/template-entity.php:21
+#: patterns/template-home.php:26
+#: patterns/template-home.php:31
+#, php-format
+msgid "Coming in a later version: %s"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-award.php:27
+msgid "Editions of the award"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-award.php:32
+msgid "Hall of fame"
+msgstr ""
+
+#: patterns/template-category.php
+msgctxt "Pattern title"
+msgid "Category history"
+msgstr ""
+
+#: patterns/template-category.php:16
+msgid "Category"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-category.php:23
+msgid "Winners over the years"
+msgstr ""
+
+#: patterns/template-edition-category.php
+msgctxt "Pattern title"
+msgid "Category of an edition"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-edition-category.php:18
+msgid "Category: finalists and winner"
+msgstr ""
+
+#: patterns/template-edition.php
+msgctxt "Pattern title"
+msgid "Edition page"
+msgstr ""
+
+#: patterns/template-edition.php:16
+msgid "Edition"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-edition.php:28
+msgid "Phases and dates"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-edition.php:33
+msgid "Categories, finalists and winners"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-edition.php:38
+msgid "Award ceremony"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-edition.php:43
+msgid "Partners"
+msgstr ""
+
+#: patterns/template-entity.php
+msgctxt "Pattern title"
+msgid "Partner or profile page"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-entity.php:21
+msgid "Editions and awards"
+msgstr ""
+
+#: patterns/template-home.php
+msgctxt "Pattern title"
+msgid "Home page"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-home.php:26
+msgid "Current edition: phase, dates and categories"
+msgstr ""
+
+#. translators: %s: name of a block
+#: patterns/template-home.php:31
+msgid "Latest winners"
+msgstr ""
+
+#: patterns/template-home.php:35
+msgid "Our awards"
+msgstr ""
+
+#: patterns/template-index.php
+msgctxt "Pattern title"
+msgid "Posts"
+msgstr ""
+
+#: patterns/template-index.php:25
+msgid "Nothing found."
+msgstr ""
+
+#: patterns/template-page-no-title.php
+msgctxt "Pattern title"
+msgid "Page without title"
+msgstr ""
+
+#: patterns/template-page.php
+msgctxt "Pattern title"
+msgid "Page"
+msgstr ""
+
+#: patterns/template-search.php
+msgctxt "Pattern title"
+msgid "Search results"
+msgstr ""
+
+#: patterns/template-search.php:26
+msgid "Nothing found. Try other words."
+msgstr ""
+
 #: theme.json
+#: styles/berlin.json
+#: styles/cannes.json
+#: styles/hollywood.json
+#: styles/london.json
+#: styles/milano.json
+#: styles/rome.json
+#: styles/stockholm.json
+#: styles/venice.json
+#: styles/vienna.json
 msgctxt "Color name"
 msgid "Background"
 msgstr ""
 
 #: theme.json
+#: styles/berlin.json
+#: styles/cannes.json
+#: styles/hollywood.json
+#: styles/london.json
+#: styles/milano.json
+#: styles/rome.json
+#: styles/stockholm.json
+#: styles/venice.json
+#: styles/vienna.json
 msgctxt "Color name"
 msgid "Surface"
 msgstr ""
 
 #: theme.json
+#: styles/berlin.json
+#: styles/cannes.json
+#: styles/hollywood.json
+#: styles/london.json
+#: styles/milano.json
+#: styles/rome.json
+#: styles/stockholm.json
+#: styles/venice.json
+#: styles/vienna.json
 msgctxt "Color name"
 msgid "Foreground"
 msgstr ""
 
 #: theme.json
+#: styles/berlin.json
+#: styles/cannes.json
+#: styles/hollywood.json
+#: styles/london.json
+#: styles/milano.json
+#: styles/rome.json
+#: styles/stockholm.json
+#: styles/venice.json
+#: styles/vienna.json
 msgctxt "Color name"
 msgid "Muted"
 msgstr ""
 
 #: theme.json
+#: styles/berlin.json
+#: styles/cannes.json
+#: styles/hollywood.json
+#: styles/london.json
+#: styles/milano.json
+#: styles/rome.json
+#: styles/stockholm.json
+#: styles/venice.json
+#: styles/vienna.json
 msgctxt "Color name"
 msgid "Primary"
 msgstr ""
 
 #: theme.json
+#: styles/berlin.json
+#: styles/cannes.json
+#: styles/hollywood.json
+#: styles/london.json
+#: styles/milano.json
+#: styles/rome.json
+#: styles/stockholm.json
+#: styles/venice.json
+#: styles/vienna.json
 msgctxt "Color name"
 msgid "Secondary"
 msgstr ""
 
 #: theme.json
+#: styles/berlin.json
+#: styles/cannes.json
+#: styles/hollywood.json
+#: styles/london.json
+#: styles/milano.json
+#: styles/rome.json
+#: styles/stockholm.json
+#: styles/venice.json
+#: styles/vienna.json
 msgctxt "Color name"
 msgid "Accent"
 msgstr ""
 
 #: theme.json
+#: styles/berlin.json
+#: styles/cannes.json
+#: styles/hollywood.json
+#: styles/london.json
+#: styles/milano.json
+#: styles/rome.json
+#: styles/stockholm.json
+#: styles/venice.json
+#: styles/vienna.json
 msgctxt "Color name"
 msgid "Winner"
 msgstr ""
 
 #: theme.json
+#: styles/berlin.json
+#: styles/cannes.json
+#: styles/hollywood.json
+#: styles/london.json
+#: styles/milano.json
+#: styles/rome.json
+#: styles/stockholm.json
+#: styles/venice.json
+#: styles/vienna.json
 msgctxt "Color name"
 msgid "Honor"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+#: styles/hollywood.json
+msgctxt "Font family name"
+msgid "Headings (Playfair Display)"
+msgstr ""
+
+#: theme.json
+#: styles/hollywood.json
+msgctxt "Font family name"
+msgid "Body (Inter)"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XS"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "S"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "M"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "L"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XL"
 msgstr ""
 
 #: theme.json
@@ -96,4 +537,134 @@ msgstr ""
 #: theme.json
 msgctxt "Template part name"
 msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr ""
+
+#: styles/berlin.json
+msgctxt "Style variation name"
+msgid "Berlin"
+msgstr ""
+
+#: styles/berlin.json
+msgctxt "Font family name"
+msgid "Headings (Archivo)"
+msgstr ""
+
+#: styles/berlin.json
+msgctxt "Font family name"
+msgid "Body (IBM Plex Sans)"
+msgstr ""
+
+#: styles/cannes.json
+msgctxt "Style variation name"
+msgid "Cannes"
+msgstr ""
+
+#: styles/cannes.json
+msgctxt "Font family name"
+msgid "Headings (Abril Fatface)"
+msgstr ""
+
+#: styles/cannes.json
+msgctxt "Font family name"
+msgid "Body (Lato)"
+msgstr ""
+
+#: styles/hollywood.json
+msgctxt "Style variation name"
+msgid "Hollywood"
+msgstr ""
+
+#: styles/london.json
+msgctxt "Style variation name"
+msgid "London"
+msgstr ""
+
+#: styles/london.json
+msgctxt "Font family name"
+msgid "Headings (Anton)"
+msgstr ""
+
+#: styles/london.json
+msgctxt "Font family name"
+msgid "Body (Space Grotesk)"
+msgstr ""
+
+#: styles/milano.json
+msgctxt "Style variation name"
+msgid "Milano"
+msgstr ""
+
+#: styles/milano.json
+msgctxt "Font family name"
+msgid "Headings (Montserrat)"
+msgstr ""
+
+#: styles/milano.json
+msgctxt "Font family name"
+msgid "Body (Montserrat)"
+msgstr ""
+
+#: styles/rome.json
+msgctxt "Style variation name"
+msgid "Rome"
+msgstr ""
+
+#: styles/rome.json
+msgctxt "Font family name"
+msgid "Headings (Cinzel)"
+msgstr ""
+
+#: styles/rome.json
+msgctxt "Font family name"
+msgid "Body (Source Sans 3)"
+msgstr ""
+
+#: styles/stockholm.json
+msgctxt "Style variation name"
+msgid "Stockholm"
+msgstr ""
+
+#: styles/stockholm.json
+msgctxt "Font family name"
+msgid "Headings (EB Garamond)"
+msgstr ""
+
+#: styles/stockholm.json
+msgctxt "Font family name"
+msgid "Body (Public Sans)"
+msgstr ""
+
+#: styles/venice.json
+msgctxt "Style variation name"
+msgid "Venice"
+msgstr ""
+
+#: styles/venice.json
+msgctxt "Font family name"
+msgid "Headings (Bodoni Moda)"
+msgstr ""
+
+#: styles/venice.json
+msgctxt "Font family name"
+msgid "Body (Karla)"
+msgstr ""
+
+#: styles/vienna.json
+msgctxt "Style variation name"
+msgid "Vienna"
+msgstr ""
+
+#: styles/vienna.json
+msgctxt "Font family name"
+msgid "Headings (DM Serif Display)"
+msgstr ""
+
+#: styles/vienna.json
+msgctxt "Font family name"
+msgid "Body (DM Sans)"
 msgstr ""
