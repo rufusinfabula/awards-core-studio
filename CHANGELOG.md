@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 – unreleased
+## 0.2.0 – 2026-11-28
 - Italian translation and translation template (`languages/`).
 
 ## 0.1.0 – 2026-11-28
