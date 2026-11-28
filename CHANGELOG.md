@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0 – 2026-11-28
+- Version aligned with Awards Core Engine 0.3.0 (milestone: MNPA data imported). No theme changes.
+
 ## 0.2.0 – 2026-11-28
 - Italian translation and translation template (`languages/`).
 
