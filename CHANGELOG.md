@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.6.1 – 2026-11-28
+- **Contrast** checked for every variation, light and dark (`tools/check-contrast.py`): Berlin and Venice links and Milano's honourable-mention colour slightly adjusted; winner and honourable-mention badges with dark text in dark mode.
+- **Keyboard focus** always visible, in the text colour, on links, buttons and fields.
 ## 0.6.0 – 2026-11-28
 - **Award page**: editions and hall of fame (anchor `#hall-of-fame`).
 - **Edition page**: award ceremony, partners and share links after the phases and categories.

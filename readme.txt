@@ -3,7 +3,7 @@ Contributors: rufusinfabula
 Requires at least: 6.7
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 0.6.0
+Stable tag: 0.6.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,9 @@ Fonts (assets/fonts), all licensed under the SIL Open Font License 1.1, https://
 Icons of the light/dark switch: original drawings, GPL-2.0-or-later.
 
 == Changelog ==
+
+= 0.6.1 =
+* Contrast checked on all variations (small palette adjustments), visible keyboard focus, readable badges in dark mode.
 
 = 0.6.0 =
 * Award, edition, category and partner pages complete with the Awards Core Engine blocks.

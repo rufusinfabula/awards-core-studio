@@ -27,7 +27,7 @@
         },
         {
           "slug": "primary",
-          "color": "#00756A",
+          "color": "#007167",
           "name": "Primary"
         },
         {
@@ -245,7 +245,7 @@
         },
         ":focus": {
           "outline": {
-            "color": "var(--wp--preset--color--accent)",
+            "color": "var(--wp--preset--color--foreground)",
             "offset": "3px",
             "style": "solid",
             "width": "2px"

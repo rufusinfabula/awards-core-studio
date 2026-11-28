@@ -47,7 +47,7 @@
         },
         {
           "slug": "honor",
-          "color": "#57B9CD",
+          "color": "#7BC8D8",
           "name": "Honor"
         }
       ]
@@ -245,7 +245,7 @@
         },
         ":focus": {
           "outline": {
-            "color": "var(--wp--preset--color--accent)",
+            "color": "var(--wp--preset--color--foreground)",
             "offset": "3px",
             "style": "solid",
             "width": "2px"

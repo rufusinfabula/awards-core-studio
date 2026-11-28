@@ -343,7 +343,7 @@
         },
         ":focus": {
           "outline": {
-            "color": "var(--wp--preset--color--accent)",
+            "color": "var(--wp--preset--color--foreground)",
             "offset": "3px",
             "style": "solid",
             "width": "2px"

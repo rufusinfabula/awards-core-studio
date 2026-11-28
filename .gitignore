@@ -6,3 +6,4 @@ Thumbs.db
 /vendor/
 .idea/
 .vscode/
+__pycache__/

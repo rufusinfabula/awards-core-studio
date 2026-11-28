@@ -44,13 +44,13 @@ VARIATIONS = [
          label_transform="uppercase", label_spacing="0.2em", button_transform="uppercase", button_spacing="0.12em",
          button_weight="600", border="1px", shadow="none"),
     dict(slug="berlin", title="Berlin", heading="Archivo", body="IBM Plex Sans",
-         light=["#E4E3DF", "#CFCDC7", "#1C1D1F", "#4C4E52", "#A33D00", "#3E4A55", "#FF6A13", "#F2B705", "#8A9097"],
+         light=["#E4E3DF", "#CFCDC7", "#1C1D1F", "#4C4E52", "#963800", "#3E4A55", "#FF6A13", "#F2B705", "#8A9097"],
          dark=["#17181A", "#25272A", "#ECEAE6", "#A2A4A7", "#FF7A2E", "#9FB0BF", "#FF7A2E", "#F2B705", "#9AA1A8"],
          radius="0px", button_radius="0px", heading_weight="800", heading_transform="uppercase", heading_spacing="-0.01em",
          label_transform="uppercase", label_spacing="0.1em", button_transform="uppercase", button_spacing="0.08em",
          button_weight="700", border="3px", shadow="none"),
     dict(slug="venice", title="Venice", heading="Bodoni Moda", body="Karla",
-         light=["#FBF7EE", "#F0E4CB", "#073B3A", "#4A6763", "#00756A", "#C2452D", "#F4A259", "#D4A017", "#6CC4BA"],
+         light=["#FBF7EE", "#F0E4CB", "#073B3A", "#4A6763", "#007167", "#C2452D", "#F4A259", "#D4A017", "#6CC4BA"],
          dark=["#04302E", "#0A403D", "#F6EFE2", "#A3C4BE", "#4FD1C0", "#FF8A6B", "#F4C26B", "#F4C26B", "#8FE0D4"],
          radius="16px", button_radius="999px", heading_weight="500", heading_transform="none", heading_spacing="0",
          label_transform="uppercase", label_spacing="0.16em", button_transform="none", button_spacing="0.01em",
@@ -68,7 +68,7 @@ VARIATIONS = [
          label_transform="uppercase", label_spacing="0.12em", button_transform="none", button_spacing="0.01em",
          button_weight="600", border="1px", shadow="none"),
     dict(slug="milano", title="Milano", heading="Montserrat", body="Montserrat",
-         light=["#FFFFFF", "#FBFAF3", "#005264", "#686868", "#007C8E", "#57B9CD", "#FFBD59", "#FFBD59", "#57B9CD"],
+         light=["#FFFFFF", "#FBFAF3", "#005264", "#686868", "#007C8E", "#57B9CD", "#FFBD59", "#FFBD59", "#7BC8D8"],
          dark=["#00303A", "#003F4C", "#F2FAFB", "#A9C3C8", "#57B9CD", "#8FD3E0", "#FFBD59", "#FFBD59", "#8FD3E0"],
          radius="16px", button_radius="999px", heading_weight="800", heading_transform="none", heading_spacing="-0.01em",
          label_transform="uppercase", label_spacing="0.08em", button_transform="none", button_spacing="0",
@@ -131,7 +131,7 @@ def styles(v):
         "spacing": {"padding": {"top": "0.8em", "bottom": "0.8em", "left": "1.6em", "right": "1.6em"}},
         ":hover": {"color": {"background": "var(--wp--preset--color--foreground)", "text": "var(--wp--preset--color--background)"},
                    "border": {"color": "var(--wp--preset--color--foreground)"}},
-        ":focus": {"outline": {"color": "var(--wp--preset--color--accent)", "offset": "3px", "style": "solid", "width": "2px"}},
+        ":focus": {"outline": {"color": "var(--wp--preset--color--foreground)", "offset": "3px", "style": "solid", "width": "2px"}},
     }
     if v["shadow"].startswith("6px"):
         button["shadow"] = "4px 4px 0 var(--wp--preset--color--foreground)"
