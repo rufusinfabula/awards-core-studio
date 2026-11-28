@@ -46,16 +46,16 @@
 <!-- wp:awards-core/phases {"align":"wide"} /-->
 <!-- /wp:awards-core/edition-state -->
 
-<!-- wp:group {"className":"acs-coming","layout":{"type":"constrained"}} -->
-<div class="wp-block-group acs-coming"><!-- wp:paragraph -->
-<p><?php echo esc_html( sprintf( /* translators: %s: name of a block */ __( 'Coming in a later version: %s', 'awards-core-studio' ), __( 'Award ceremony', 'awards-core-studio' ) ) ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"acs-coming","layout":{"type":"constrained"}} -->
-<div class="wp-block-group acs-coming"><!-- wp:paragraph -->
-<p><?php echo esc_html( sprintf( /* translators: %s: name of a block */ __( 'Coming in a later version: %s', 'awards-core-studio' ), __( 'Partners', 'awards-core-studio' ) ) ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading"><?php echo esc_html__( 'Award ceremony', 'awards-core-studio' ); ?></h2>
+<!-- /wp:heading -->
+<!-- wp:awards-core/event {"align":"wide"} /-->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading"><?php echo esc_html__( 'Partners', 'awards-core-studio' ); ?></h2>
+<!-- /wp:heading -->
+<!-- wp:awards-core/partners {"align":"wide"} /-->
+
+<!-- wp:awards-core/share /-->
 </div>
 <!-- /wp:group -->
 </main>

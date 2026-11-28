@@ -306,24 +306,7 @@ msgstr "Pagina del premio"
 msgid "Award"
 msgstr "Premio"
 
-#. translators: %s: name of a block
-#: patterns/template-award.php:27
-#: patterns/template-award.php:32
-#: patterns/template-category.php:23
-#: patterns/template-edition.php:51
-#: patterns/template-edition.php:56
-#: patterns/template-entity.php:21
-#, php-format
-msgid "Coming in a later version: %s"
-msgstr "In arrivo in una versione successiva: %s"
-
-#. translators: %s: name of a block
-#: patterns/template-award.php:27
-msgid "Editions of the award"
-msgstr "Edizioni del premio"
-
-#. translators: %s: name of a block
-#: patterns/template-award.php:32
+#: patterns/template-award.php:30
 msgid "Hall of fame"
 msgstr "Albo d'oro"
 
@@ -335,11 +318,6 @@ msgstr "Storico della categoria"
 #: patterns/template-category.php:16
 msgid "Category"
 msgstr "Categoria"
-
-#. translators: %s: name of a block
-#: patterns/template-category.php:23
-msgid "Winners over the years"
-msgstr "Vincitori negli anni"
 
 #: patterns/template-edition-category.php
 msgctxt "Pattern title"
@@ -359,13 +337,11 @@ msgstr "Edizione"
 msgid "Phases and dates"
 msgstr "Fasi e date"
 
-#. translators: %s: name of a block
-#: patterns/template-edition.php:51
+#: patterns/template-edition.php:50
 msgid "Award ceremony"
 msgstr "Premiazione"
 
-#. translators: %s: name of a block
-#: patterns/template-edition.php:56
+#: patterns/template-edition.php:54
 msgid "Partners"
 msgstr "Partner"
 
@@ -373,11 +349,6 @@ msgstr "Partner"
 msgctxt "Pattern title"
 msgid "Partner or profile page"
 msgstr "Pagina di un partner o di un profilo"
-
-#. translators: %s: name of a block
-#: patterns/template-entity.php:21
-msgid "Editions and awards"
-msgstr "Edizioni e premi"
 
 #: patterns/template-home.php
 msgctxt "Pattern title"
@@ -654,3 +625,7 @@ msgstr "Tutte le categorie"
 #: patterns/template-edition.php:44
 msgid "Phases"
 msgstr "Fasi"
+
+#: patterns/template-award.php:26
+msgid "Editions"
+msgstr "Edizioni"

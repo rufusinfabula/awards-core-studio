@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Awards Core Studio 0.4.0\n"
+"Project-Id-Version: Awards Core Studio 0.5.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/awards-core-studio\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-28T19:53:58+00:00\n"
+"POT-Creation-Date: 2026-11-28T19:58:44+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: awards-core-studio\n"
@@ -200,24 +200,11 @@ msgstr ""
 msgid "Award"
 msgstr ""
 
-#. translators: %s: name of a block
-#: patterns/template-award.php:27
-#: patterns/template-award.php:32
-#: patterns/template-category.php:23
-#: patterns/template-edition.php:51
-#: patterns/template-edition.php:56
-#: patterns/template-entity.php:21
-#, php-format
-msgid "Coming in a later version: %s"
+#: patterns/template-award.php:26
+msgid "Editions"
 msgstr ""
 
-#. translators: %s: name of a block
-#: patterns/template-award.php:27
-msgid "Editions of the award"
-msgstr ""
-
-#. translators: %s: name of a block
-#: patterns/template-award.php:32
+#: patterns/template-award.php:30
 msgid "Hall of fame"
 msgstr ""
 
@@ -228,11 +215,6 @@ msgstr ""
 
 #: patterns/template-category.php:16
 msgid "Category"
-msgstr ""
-
-#. translators: %s: name of a block
-#: patterns/template-category.php:23
-msgid "Winners over the years"
 msgstr ""
 
 #: patterns/template-edition-category.php
@@ -265,24 +247,17 @@ msgstr ""
 msgid "Phases"
 msgstr ""
 
-#. translators: %s: name of a block
-#: patterns/template-edition.php:51
+#: patterns/template-edition.php:50
 msgid "Award ceremony"
 msgstr ""
 
-#. translators: %s: name of a block
-#: patterns/template-edition.php:56
+#: patterns/template-edition.php:54
 msgid "Partners"
 msgstr ""
 
 #: patterns/template-entity.php
 msgctxt "Pattern title"
 msgid "Partner or profile page"
-msgstr ""
-
-#. translators: %s: name of a block
-#: patterns/template-entity.php:21
-msgid "Editions and awards"
 msgstr ""
 
 #: patterns/template-home.php

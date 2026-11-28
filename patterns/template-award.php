@@ -22,16 +22,14 @@
 <!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
 <!-- wp:post-content {"layout":{"type":"constrained"}} /-->
-<!-- wp:group {"className":"acs-coming","layout":{"type":"constrained"}} -->
-<div class="wp-block-group acs-coming"><!-- wp:paragraph -->
-<p><?php echo esc_html( sprintf( /* translators: %s: name of a block */ __( 'Coming in a later version: %s', 'awards-core-studio' ), __( 'Editions of the award', 'awards-core-studio' ) ) ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
-<!-- wp:group {"className":"acs-coming","layout":{"type":"constrained"}} -->
-<div class="wp-block-group acs-coming"><!-- wp:paragraph -->
-<p><?php echo esc_html( sprintf( /* translators: %s: name of a block */ __( 'Coming in a later version: %s', 'awards-core-studio' ), __( 'Hall of fame', 'awards-core-studio' ) ) ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading"><?php echo esc_html__( 'Editions', 'awards-core-studio' ); ?></h2>
+<!-- /wp:heading -->
+<!-- wp:awards-core/editions {"align":"wide"} /-->
+<!-- wp:heading {"level":2,"anchor":"hall-of-fame"} -->
+<h2 class="wp-block-heading" id="hall-of-fame"><?php echo esc_html__( 'Hall of fame', 'awards-core-studio' ); ?></h2>
+<!-- /wp:heading -->
+<!-- wp:awards-core/hall-of-fame {"align":"wide"} /-->
 </div>
 <!-- /wp:group -->
 </main>

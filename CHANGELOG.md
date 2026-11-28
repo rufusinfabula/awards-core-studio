@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0 – unreleased
+- **Award page**: editions and hall of fame (anchor `#hall-of-fame`).
+- **Edition page**: award ceremony, partners and share links after the phases and categories.
+- **Category page of an edition**: share links. **Category history** page: winners and finalists over the years. **Partner and profile pages**: appearances.
+- No more placeholders: every template uses the Awards Core Engine blocks.
+
 ## 0.5.0 – 2026-11-28
 - **Home page**: current edition and latest winners (Awards Core Engine blocks) before the list of awards.
 - **Edition page** follows the life of the edition: while it runs, phases and categories; when it is closed, winners first, then all the categories and the phases.

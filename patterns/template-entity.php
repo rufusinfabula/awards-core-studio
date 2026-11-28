@@ -16,11 +16,7 @@
 <!-- wp:post-title {"level":1,"fontSize":"xx-large"} /-->
 <!-- wp:post-excerpt {"fontSize":"large"} /-->
 <!-- wp:post-content {"layout":{"type":"constrained"}} /-->
-<!-- wp:group {"className":"acs-coming","layout":{"type":"constrained"}} -->
-<div class="wp-block-group acs-coming"><!-- wp:paragraph -->
-<p><?php echo esc_html( sprintf( /* translators: %s: name of a block */ __( 'Coming in a later version: %s', 'awards-core-studio' ), __( 'Editions and awards', 'awards-core-studio' ) ) ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
+<!-- wp:awards-core/appearances /-->
 </div>
 <!-- /wp:group -->
 </main>
