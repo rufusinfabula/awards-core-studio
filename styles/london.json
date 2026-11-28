@@ -135,6 +135,10 @@
       "label": {
         "transform": "uppercase",
         "spacing": "0.06em"
+      },
+      "logo": {
+        "frame": "#FFFFFF",
+        "radius": "22%"
       }
     }
   },

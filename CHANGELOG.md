@@ -1,5 +1,7 @@
 # Changelog
 
+## 0.6.2 – 2026-11-28
+- **Award logos** always in a white square with rounded corners, in every variation and in dark mode: new **Logo** style of the Featured image block, used in the list of awards on the home page. Frame colour and radius are theme tokens (`custom.logo.frame`, `custom.logo.radius`).
 ## 0.6.1 – 2026-11-28
 - **Contrast** checked for every variation, light and dark (`tools/check-contrast.py`): Berlin and Venice links and Milano's honourable-mention colour slightly adjusted; winner and honourable-mention badges with dark text in dark mode.
 - **Keyboard focus** always visible, in the text colour, on links, buttons and fields.

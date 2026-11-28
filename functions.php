@@ -129,6 +129,13 @@ add_action(
 				'label' => __( 'Label', 'awards-core-studio' ),
 			)
 		);
+		register_block_style(
+			'core/post-featured-image',
+			array(
+				'name'  => 'acs-logo',
+				'label' => __( 'Logo', 'awards-core-studio' ),
+			)
+		);
 	}
 );
 

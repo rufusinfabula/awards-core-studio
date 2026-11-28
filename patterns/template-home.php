@@ -39,7 +39,7 @@
 <!-- wp:query {"queryId":11,"query":{"perPage":12,"postType":"awards_award","order":"asc","orderBy":"title","inherit":false}} -->
 <div class="wp-block-query"><!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
 <!-- wp:group {"className":"is-style-acs-card","layout":{"type":"constrained"}} -->
-<div class="wp-block-group is-style-acs-card"><!-- wp:post-featured-image {"isLink":true,"aspectRatio":"1","scale":"contain","width":"96px"} /-->
+<div class="wp-block-group is-style-acs-card"><!-- wp:post-featured-image {"isLink":true,"aspectRatio":"1","scale":"contain","width":"96px","className":"is-style-acs-logo"} /-->
 <!-- wp:post-title {"isLink":true,"fontSize":"large"} /-->
 <!-- wp:post-excerpt {"moreText":""} /--></div>
 <!-- /wp:group -->

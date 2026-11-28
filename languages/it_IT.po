@@ -39,7 +39,7 @@ msgstr ""
 msgid "https://github.com/rufusinfabula"
 msgstr ""
 
-#: functions.php:154
+#: functions.php:161
 msgid "Awards Core Studio is made for the Awards Core Engine plugin, which adds awards, editions, categories and their blocks. Install and activate it to use the theme fully."
 msgstr "Awards Core Studio è pensato per il plugin Awards Core Engine, che aggiunge premi, edizioni, categorie e i loro blocchi. Installalo e attivalo per usare il tema al completo."
 
@@ -629,3 +629,7 @@ msgstr "Fasi"
 #: patterns/template-award.php:26
 msgid "Editions"
 msgstr "Edizioni"
+
+#: functions.php:136
+msgid "Logo"
+msgstr "Logo"

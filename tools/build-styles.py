@@ -113,6 +113,8 @@ def settings(v):
             "border": {"width": v["border"]},
             "shadow": {"card": v["shadow"]},
             "label": {"transform": v["label_transform"], "spacing": v["label_spacing"]},
+            # Award logos: always in a white rounded square, in every variation and in dark mode.
+            "logo": {"frame": "#FFFFFF", "radius": "22%"},
         },
     }
 

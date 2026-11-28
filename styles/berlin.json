@@ -183,6 +183,10 @@
       "label": {
         "transform": "uppercase",
         "spacing": "0.1em"
+      },
+      "logo": {
+        "frame": "#FFFFFF",
+        "radius": "22%"
       }
     }
   },
