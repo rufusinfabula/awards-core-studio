@@ -2,7 +2,7 @@
 
 Block theme for awards websites, made for the [Awards Core Engine](https://github.com/rufusinfabula/awards-core-engine) plugin.
 
-> **Status: in development (0.5.0).** Not ready for production sites yet. Version 1.0.0 will be the first stable release.
+> **Status: in development (0.6.0).** Not ready for production sites yet. Version 1.0.0 will be the first stable release.
 
 ## Planned for 1.0.0
 

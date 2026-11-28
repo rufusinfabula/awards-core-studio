@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.6.0 – unreleased
+## 0.6.0 – 2026-11-28
 - **Award page**: editions and hall of fame (anchor `#hall-of-fame`).
 - **Edition page**: award ceremony, partners and share links after the phases and categories.
 - **Category page of an edition**: share links. **Category history** page: winners and finalists over the years. **Partner and profile pages**: appearances.
