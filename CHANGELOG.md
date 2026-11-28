@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.0 – unreleased
+## 0.4.0 – 2026-11-28
 Theme structure and the nine style variations.
 
 - **Nine style variations** named after cities — Hollywood (default), London, Vienna, Rome, Berlin, Venice, Cannes, Stockholm, Milano — each with its palette, fonts and details (corner radius, buttons, headings, shadows). Shared colour slugs: background, surface, foreground, muted, primary, secondary, accent, winner, honor. Generated from one description by `tools/build-styles.py`.
